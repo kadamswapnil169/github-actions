@@ -1,7 +1,6 @@
 name: Validate Workflow
 
-on:
-  push:
+on: push
   # pull_request:
 
 jobs:
@@ -11,5 +10,8 @@ jobs:
       - name: Get repo-code
         uses: actions/checkout@v4
 
-      - name: validate file
+      - name: validate html file
         run: test -f index.html  
+
+      - name: validate js file
+        run: test -f script.js
